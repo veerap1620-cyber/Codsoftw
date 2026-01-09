@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Restaurant Menu</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #fafafa;
+    }
+    .menu {
+      width: 400px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    h2 {
+      text-align: center;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="menu">
+  <h2>Restaurant Menu</h2>
+
+  <h3>Starters</h3>
+  <div class="item"><span>Veg Soup</span><span>₹80</span></div>
+  <div class="item"><span>Paneer Fry</span><span>₹120</span></div>
+
+  <h3>Main Course</h3>
+  <div class="item"><span>Veg Biryani</span><span>₹150</span></div>
+  <div class="item"><span>Fried Rice</span><span>₹140</span></div>
+</div>
+
+</body>
+</html>
